@@ -16,6 +16,7 @@ public class Calculator extends JFrame {
 		setLocationRelativeTo(null);
 		setVisible(true);
 	}
+	
 	private void organizeLayout() {
 		setLayout(new BorderLayout());
 		
